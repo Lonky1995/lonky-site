@@ -1,35 +1,6 @@
 {
-  "generatedAt": "2026-09-25T05:01:20.603Z",
-  "positions": [
-    {
-      "id": "pos_1790089759467_xwl68y",
-      "symbol": "GLW",
-      "companyName": "Corning Incorporated",
-      "direction": "long",
-      "size": "60",
-      "entryTime": 1790089759467,
-      "entryPrice": "154.80",
-      "logic": "判断整体市场重新回到半导体主线：Meta 的 Muse 重新带动 AI 产品升级，以及算力与半导体需求。技术面上，日线级别收敛，预期后续向上。",
-      "validate": "日线向上有效突破当前收敛区间，并由半导体/AI 算力需求继续强化确认。",
-      "invalidate": "日线向下有效跌破当前收敛区间，或 AI 算力与半导体需求再加速的判断被后续数据否定。",
-      "conviction": 3,
-      "status": "active"
-    },
-    {
-      "id": "pos_1790089759437_bkkgra",
-      "symbol": "SOXL",
-      "companyName": "Direxion Daily Semiconductor Bull 3X Shares",
-      "direction": "long",
-      "size": "25",
-      "entryTime": 1790089759437,
-      "entryPrice": "131.83",
-      "logic": "判断整体市场重新回到半导体主线：Meta 的 Muse 重新带动 AI 产品升级，以及算力与半导体需求。技术面上，日线级别收敛，预期后续向上。",
-      "validate": "日线向上有效突破当前收敛区间，并由半导体/AI 算力需求继续强化确认。",
-      "invalidate": "日线向下有效跌破当前收敛区间，或 AI 算力与半导体需求再加速的判断被后续数据否定。",
-      "conviction": 3,
-      "status": "active"
-    }
-  ],
+  "generatedAt": "2026-10-15T15:50:45.120Z",
+  "positions": [],
   "watchlist": [],
   "equityCurve": [
     {
