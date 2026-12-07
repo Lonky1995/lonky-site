@@ -2,47 +2,47 @@
   "schemaVersion": 1,
   "methodologyVersion": "posture-v5-eight-factor-aggregate",
   "date": "2026-12-07",
-  "score": 47,
+  "score": 46,
   "verdict": "谨慎",
   "factors": [
     {
       "key": "trend",
       "label": "趋势",
-      "score": 42,
-      "raw": -1.6,
-      "note": "5日 -1.3% · 20日 -1.7% · 距20日线 -1.4%",
+      "score": 40,
+      "raw": -1.9,
+      "note": "5日 -1.6% · 20日 -1.9% · 距20日线 -1.7%",
       "inputs": {
-        "dev200": -0.015892758861891787,
-        "ret5": -0.013343871090978565,
-        "ret20": -0.01652407893484209,
-        "dev20": -0.01409044683589078,
-        "longScore": 47.053620569054104,
-        "momentumScore": 38.1012142019032
+        "dev200": -0.018601178021532827,
+        "ret5": -0.01607269551929269,
+        "ret20": -0.01924410776700347,
+        "dev20": -0.01668314300323881,
+        "longScore": 45.699410989233584,
+        "momentumScore": 35.87403586465559
       }
     },
     {
       "key": "credit",
       "label": "信用",
-      "score": 58,
-      "raw": 348,
-      "note": "利差低位 · 近期稳定",
+      "score": 55,
+      "raw": 355,
+      "note": "利差偏高 · 近期走阔",
       "inputs": {
         "source": "ICE BofA US High Yield OAS",
-        "valueBps": 348,
-        "change20Bps": 0,
-        "dataAsOf": "2026-12-03",
-        "zScore": 1.4775
+        "valueBps": 355,
+        "change20Bps": 13,
+        "dataAsOf": "2026-12-04",
+        "zScore": 1.7023
       }
     },
     {
       "key": "vol",
       "label": "波动",
-      "score": 50,
-      "raw": 22.84,
+      "score": 47,
+      "raw": 23.37,
       "note": "波动可控",
       "inputs": {
-        "vix": 22.84,
-        "change5Pct": 0.04007285974499086
+        "vix": 23.37,
+        "change5Pct": 0.06420765027322406
       }
     },
     {
@@ -119,7 +119,7 @@
     "crowding": 0.1,
     "valuation": 0.1
   },
-  "updatedAt": 1796655615487,
+  "updatedAt": 1796679017139,
   "history": [
     {
       "date": "2026-09-15",
@@ -195,10 +195,10 @@
     },
     {
       "date": "2026-12-07",
-      "score": 47,
-      "trend": 42,
-      "credit": 58,
-      "vol": 50,
+      "score": 46,
+      "trend": 40,
+      "credit": 55,
+      "vol": 47,
       "leadership": 0,
       "breadth": 48,
       "liquidity": 28,
