@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "posture-v5-eight-factor-aggregate",
-  "date": "2026-12-09",
-  "score": 46,
+  "date": "2026-12-10",
+  "score": 40,
   "verdict": "谨慎",
   "factors": [
     {
       "key": "trend",
       "label": "趋势",
-      "score": 40,
-      "raw": -1.4,
-      "note": "5日 -1.9% · 20日 -3.4% · 距20日线 -0.8%",
+      "score": 20,
+      "raw": -4.3,
+      "note": "5日 -4.8% · 20日 -7.4% · 距20日线 -3.4%",
       "inputs": {
-        "dev200": -0.014220724650799266,
-        "ret5": -0.01909698725062936,
-        "ret20": -0.03356358011521221,
-        "dev20": -0.008142876693581713,
-        "longScore": 47.889637674600365,
-        "momentumScore": 35.3261153327276
+        "dev200": -0.04319157018451614,
+        "ret5": -0.048269704266890257,
+        "ret20": -0.0741106329213882,
+        "dev20": -0.033500507292022585,
+        "longScore": 33.40421490774193,
+        "momentumScore": 10.39149066013102
       }
     },
     {
@@ -37,12 +37,12 @@
     {
       "key": "vol",
       "label": "波动",
-      "score": 53,
-      "raw": 20.71,
-      "note": "波动回升",
+      "score": 31,
+      "raw": 26.23,
+      "note": "波动偏高",
       "inputs": {
-        "vix": 20.71,
-        "change5Pct": 0.1267682263329708
+        "vix": 26.23,
+        "change5Pct": 0.42091007583965334
       }
     },
     {
@@ -76,7 +76,7 @@
         "confidence": "high",
         "vulnerability": "high",
         "buffer": 11.08,
-        "dataAsOf": "2026-12-08",
+        "dataAsOf": "2026-12-09",
         "indicators": 12,
         "totalIndicators": 12
       }
@@ -119,20 +119,8 @@
     "crowding": 0.1,
     "valuation": 0.1
   },
-  "updatedAt": 1796851815925,
+  "updatedAt": 1796938215086,
   "history": [
-    {
-      "date": "2026-09-17",
-      "score": 54,
-      "trend": 65,
-      "credit": 66,
-      "vol": 76,
-      "leadership": 24,
-      "breadth": 56,
-      "liquidity": 43,
-      "crowding": 24,
-      "valuation": 66
-    },
     {
       "date": "2026-09-18",
       "score": 53,
@@ -199,6 +187,18 @@
       "trend": 40,
       "credit": 52,
       "vol": 53,
+      "leadership": 0,
+      "breadth": 48,
+      "liquidity": 27,
+      "crowding": 33,
+      "valuation": 67
+    },
+    {
+      "date": "2026-12-10",
+      "score": 40,
+      "trend": 20,
+      "credit": 52,
+      "vol": 31,
       "leadership": 0,
       "breadth": 48,
       "liquidity": 27,
