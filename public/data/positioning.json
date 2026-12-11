@@ -1,23 +1,23 @@
 {
-  "date": "2026-09-18",
-  "crowding": 67,
+  "date": "2026-12-01",
+  "crowding": 81,
   "components": [
     {
       "key": "asset_mgr",
       "label": "COT 资管净仓",
-      "value": 44,
-      "percentile": 52.5,
+      "value": 44.5,
+      "percentile": 52,
       "windowPoints": 200,
-      "date": "2026-09-08",
+      "date": "2026-12-01",
       "source": "cftc"
     },
     {
       "key": "lev_money",
       "label": "COT 杠杆基金净仓",
-      "value": -16.5,
-      "percentile": 49,
+      "value": -11.9,
+      "percentile": 89.5,
       "windowPoints": 200,
-      "date": "2026-09-08",
+      "date": "2026-12-01",
       "source": "cftc"
     },
     {
@@ -46,5 +46,5 @@
       "signal": "long"
     }
   ],
-  "updatedAt": 1796938212011
+  "updatedAt": 1796997605712
 }
