@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "posture-v5-eight-factor-aggregate",
-  "date": "2026-12-11",
-  "score": 40,
+  "date": "2026-12-14",
+  "score": 42,
   "verdict": "谨慎",
   "factors": [
     {
       "key": "trend",
       "label": "趋势",
-      "score": 25,
-      "raw": -4.1,
-      "note": "5日 -3.1% · 20日 -6.8% · 距20日线 -2.8%",
+      "score": 32,
+      "raw": -3.6,
+      "note": "5日 -1.7% · 20日 -6.0% · 距20日线 -1.9%",
       "inputs": {
-        "dev200": -0.04086134130228847,
-        "ret5": -0.03130150532908482,
-        "ret20": -0.06845678360101437,
-        "dev20": -0.027579199027152113,
-        "longScore": 34.56932934885577,
-        "momentumScore": 18.963634614418627
+        "dev200": -0.035763893161578464,
+        "ret5": -0.016626452561222527,
+        "ret20": -0.05994405928125457,
+        "dev20": -0.019199703470939466,
+        "longScore": 37.11805341921077,
+        "momentumScore": 28.06727144240357
       }
     },
     {
@@ -37,12 +37,12 @@
     {
       "key": "vol",
       "label": "波动",
-      "score": 47,
-      "raw": 23.25,
+      "score": 53,
+      "raw": 22.73,
       "note": "波动可控",
       "inputs": {
-        "vix": 23.25,
-        "change5Pct": 0.07291185971389003
+        "vix": 22.73,
+        "change5Pct": -0.022785898538263183
       }
     },
     {
@@ -119,20 +119,8 @@
     "crowding": 0.1,
     "valuation": 0.1
   },
-  "updatedAt": 1797024617079,
+  "updatedAt": 1797260425996,
   "history": [
-    {
-      "date": "2026-09-21",
-      "score": 54,
-      "trend": 74,
-      "credit": 67,
-      "vol": 76,
-      "leadership": 8,
-      "breadth": 56,
-      "liquidity": 43,
-      "crowding": 33,
-      "valuation": 67
-    },
     {
       "date": "2026-09-23",
       "score": 53,
@@ -199,6 +187,18 @@
       "trend": 25,
       "credit": 46,
       "vol": 47,
+      "leadership": 0,
+      "breadth": 48,
+      "liquidity": 29,
+      "crowding": 19,
+      "valuation": 67
+    },
+    {
+      "date": "2026-12-14",
+      "score": 42,
+      "trend": 32,
+      "credit": 46,
+      "vol": 53,
       "leadership": 0,
       "breadth": 48,
       "liquidity": 29,
