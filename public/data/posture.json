@@ -1,48 +1,48 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "posture-v5-eight-factor-aggregate",
-  "date": "2026-12-15",
-  "score": 37,
+  "date": "2026-12-16",
+  "score": 39,
   "verdict": "防守",
   "factors": [
     {
       "key": "trend",
       "label": "趋势",
-      "score": 14,
-      "raw": -6.4,
-      "note": "5日 -4.9% · 20日 -6.9% · 距20日线 -4.3%",
+      "score": 22,
+      "raw": -5.3,
+      "note": "5日 -3.9% · 20日 -5.0% · 距20日线 -3.1%",
       "inputs": {
-        "dev200": -0.06368599615177961,
-        "ret5": -0.049409133579987774,
-        "ret20": -0.0694371241300088,
-        "dev20": -0.043489373879148974,
-        "longScore": 23.157001924110194,
-        "momentumScore": 7.460976825286285
+        "dev200": -0.05348055790737005,
+        "ret5": -0.039461883408071774,
+        "ret20": -0.04954672055048892,
+        "dev20": -0.03051614587866691,
+        "longScore": 28.259721046314972,
+        "momentumScore": 18.416203479338954
       }
     },
     {
       "key": "credit",
       "label": "信用",
       "score": 46,
-      "raw": 385,
+      "raw": 391,
       "note": "利差偏高 · 近期走阔",
       "inputs": {
         "source": "ICE BofA US High Yield OAS",
-        "valueBps": 385,
-        "change20Bps": 51,
-        "dataAsOf": "2026-12-14",
-        "zScore": 2.6658
+        "valueBps": 391,
+        "change20Bps": 48,
+        "dataAsOf": "2026-12-15",
+        "zScore": 2.8586
       }
     },
     {
       "key": "vol",
       "label": "波动",
-      "score": 37,
-      "raw": 25.38,
-      "note": "波动偏高",
+      "score": 43,
+      "raw": 23.8,
+      "note": "波动回升",
       "inputs": {
-        "vix": 25.38,
-        "change5Pct": 0.1626202473660101
+        "vix": 23.8,
+        "change5Pct": 0.1480945489628558
       }
     },
     {
@@ -76,7 +76,7 @@
         "confidence": "high",
         "vulnerability": "high",
         "buffer": 11.39,
-        "dataAsOf": "2026-12-14",
+        "dataAsOf": "2026-12-15",
         "indicators": 12,
         "totalIndicators": 12
       }
@@ -119,20 +119,8 @@
     "crowding": 0.1,
     "valuation": 0.1
   },
-  "updatedAt": 1797370216969,
+  "updatedAt": 1797456615302,
   "history": [
-    {
-      "date": "2026-12-07",
-      "score": 46,
-      "trend": 40,
-      "credit": 55,
-      "vol": 47,
-      "leadership": 0,
-      "breadth": 48,
-      "liquidity": 28,
-      "crowding": 33,
-      "valuation": 67
-    },
     {
       "date": "2026-12-08",
       "score": 46,
@@ -199,6 +187,18 @@
       "trend": 14,
       "credit": 46,
       "vol": 37,
+      "leadership": 0,
+      "breadth": 48,
+      "liquidity": 30,
+      "crowding": 19,
+      "valuation": 67
+    },
+    {
+      "date": "2026-12-16",
+      "score": 39,
+      "trend": 22,
+      "credit": 46,
+      "vol": 43,
       "leadership": 0,
       "breadth": 48,
       "liquidity": 30,
