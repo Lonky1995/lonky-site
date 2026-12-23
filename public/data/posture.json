@@ -1,48 +1,48 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "posture-v5-eight-factor-aggregate",
-  "date": "2026-12-22",
-  "score": 54,
-  "verdict": "谨慎",
+  "date": "2026-12-23",
+  "score": 55,
+  "verdict": "选择性",
   "factors": [
     {
       "key": "trend",
       "label": "趋势",
-      "score": 63,
-      "raw": -1,
-      "note": "5日 +5.8% · 20日 +0.9% · 距20日线 +1.1%",
+      "score": 67,
+      "raw": -0.3,
+      "note": "5日 +5.5% · 20日 +2.2% · 距20日线 +1.8%",
       "inputs": {
-        "dev200": -0.010499540894599257,
-        "ret5": 0.05828020390083788,
-        "ret20": 0.008874551772833694,
-        "dev20": 0.01139572471215744,
-        "longScore": 49.750229552700375,
-        "momentumScore": 71.9443335328581
+        "dev200": -0.003092768811967739,
+        "ret5": 0.055002513826043264,
+        "ret20": 0.021786916719997995,
+        "dev20": 0.018255929624379386,
+        "longScore": 53.45361559401613,
+        "momentumScore": 76.38312932812612
       }
     },
     {
       "key": "credit",
       "label": "信用",
-      "score": 58,
-      "raw": 357,
-      "note": "利差偏高 · 近期稳定",
+      "score": 59,
+      "raw": 358,
+      "note": "利差偏高 · 近期收窄",
       "inputs": {
         "source": "ICE BofA US High Yield OAS",
-        "valueBps": 357,
-        "change20Bps": -6,
-        "dataAsOf": "2026-12-21",
-        "zScore": 1.7665
+        "valueBps": 358,
+        "change20Bps": -14,
+        "dataAsOf": "2026-12-22",
+        "zScore": 1.7986
       }
     },
     {
       "key": "vol",
       "label": "波动",
-      "score": 77,
-      "raw": 17.31,
-      "note": "波动可控",
+      "score": 80,
+      "raw": 15.68,
+      "note": "波动低位",
       "inputs": {
-        "vix": 17.31,
-        "change5Pct": -0.31850393700787405
+        "vix": 15.68,
+        "change5Pct": -0.3403449726546066
       }
     },
     {
@@ -65,18 +65,18 @@
     {
       "key": "liquidity",
       "label": "美元流动性",
-      "score": 32,
-      "raw": 68,
+      "score": 33,
+      "raw": 67,
       "note": "中性 · 改善 · 缓冲尚可",
       "inputs": {
         "source": "DollarLiquidity DLI",
-        "percentile5y": 68,
+        "percentile5y": 67,
         "status": "risk-off",
         "momentum": "improving",
         "confidence": "high",
         "vulnerability": "high",
         "buffer": 11.38,
-        "dataAsOf": "2026-12-21",
+        "dataAsOf": "2026-12-22",
         "indicators": 12,
         "totalIndicators": 12
       }
@@ -119,20 +119,8 @@
     "crowding": 0.1,
     "valuation": 0.1
   },
-  "updatedAt": 1797975016567,
+  "updatedAt": 1798061433770,
   "history": [
-    {
-      "date": "2026-12-14",
-      "score": 39,
-      "trend": 21,
-      "credit": 46,
-      "vol": 44,
-      "leadership": 0,
-      "breadth": 48,
-      "liquidity": 29,
-      "crowding": 19,
-      "valuation": 67
-    },
     {
       "date": "2026-12-15",
       "score": 37,
@@ -202,6 +190,18 @@
       "leadership": 0,
       "breadth": 48,
       "liquidity": 32,
+      "crowding": 26,
+      "valuation": 67
+    },
+    {
+      "date": "2026-12-23",
+      "score": 55,
+      "trend": 67,
+      "credit": 59,
+      "vol": 80,
+      "leadership": 0,
+      "breadth": 48,
+      "liquidity": 33,
       "crowding": 26,
       "valuation": 67
     }
