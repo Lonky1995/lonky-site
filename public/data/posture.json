@@ -65,18 +65,18 @@
     {
       "key": "liquidity",
       "label": "美元流动性",
-      "score": 33,
-      "raw": 67,
+      "score": 34,
+      "raw": 66,
       "note": "中性 · 改善 · 缓冲尚可",
       "inputs": {
         "source": "DollarLiquidity DLI",
-        "percentile5y": 67,
+        "percentile5y": 66,
         "status": "neutral",
         "momentum": "improving",
         "confidence": "high",
         "vulnerability": "high",
         "buffer": 11.38,
-        "dataAsOf": "2026-12-23",
+        "dataAsOf": "2026-12-24",
         "indicators": 12,
         "totalIndicators": 12
       }
@@ -119,7 +119,7 @@
     "crowding": 0.1,
     "valuation": 0.1
   },
-  "updatedAt": 1798147817485,
+  "updatedAt": 1798234215086,
   "history": [
     {
       "date": "2026-12-16",
@@ -201,7 +201,7 @@
       "vol": 81,
       "leadership": 0,
       "breadth": 48,
-      "liquidity": 33,
+      "liquidity": 34,
       "crowding": 26,
       "valuation": 67
     }
