@@ -1,18 +1,19 @@
 {
   "date": "2026-12-28",
-  "summary": "数据说明：广度刷新失败，使用缓存 2026-09-23（breadth refresh failed: HTTP 502）。\n⚠️ 研判生成失败，请查看下方跨资产行情。",
-  "summaryPhase": "open",
-  "summaryUpdatedAt": 1798470018680,
+  "summary": "数据说明：广度刷新失败，使用缓存 2026-09-23（breadth refresh failed: HTTP 502）；SPY/QQQ 50日趋势拥挤代理已按收盘后报价刷新，数据日 2026-12-14。\n⚠️ 研判生成失败，请查看下方跨资产行情。",
+  "summaryPhase": "close",
+  "summaryUpdatedAt": 1798493421871,
   "dataNotes": [
-    "广度刷新失败，使用缓存 2026-09-23（breadth refresh failed: HTTP 502）"
+    "广度刷新失败，使用缓存 2026-09-23（breadth refresh failed: HTTP 502）",
+    "SPY/QQQ 50日趋势拥挤代理已按收盘后报价刷新，数据日 2026-12-14"
   ],
   "cards": [
     {
       "key": "spy",
       "label": "SPY",
       "group": "股指",
-      "price": 735.99,
-      "changePct": -0.57,
+      "price": 738.73,
+      "changePct": -0.2,
       "spark": [
         719.14,
         727.39,
@@ -20,15 +21,15 @@
         728.7,
         734.44,
         740.23,
-        735.51
+        738.58
       ]
     },
     {
       "key": "gold",
       "label": "黄金",
       "group": "汇率商品",
-      "price": 3596.4,
-      "changePct": -1.38,
+      "price": 3608.1,
+      "changePct": -1.06,
       "spark": [
         3734.6,
         3677.9,
@@ -36,15 +37,15 @@
         3607.3,
         3618.6,
         3646.7,
-        3599.5
+        3606.8
       ]
     },
     {
       "key": "oil",
       "label": "原油(布伦特)",
       "group": "汇率商品",
-      "price": 88.06,
-      "changePct": -0.18,
+      "price": 88.14,
+      "changePct": -0.09,
       "spark": [
         89.66,
         90.02,
@@ -52,15 +53,15 @@
         93.9,
         88.26,
         87.99,
-        88.03
+        88.17
       ]
     },
     {
       "key": "vix",
       "label": "VIX",
       "group": "波动",
-      "price": 16.63,
-      "changePct": 12.21,
+      "price": 15.43,
+      "changePct": 4.12,
       "spark": [
         20.38,
         17.39,
@@ -68,15 +69,15 @@
         17.35,
         15.68,
         14.82,
-        16.77
+        15.47
       ]
     },
     {
       "key": "btc",
       "label": "BTC",
       "group": "加密",
-      "price": 48514.56,
-      "changePct": -1.48,
+      "price": 48762.7,
+      "changePct": -0.97,
       "spark": [
         47975.96,
         47004.64,
@@ -84,9 +85,9 @@
         49875.83,
         49307.6,
         49239.82,
-        48523.2
+        48752.12
       ]
     }
   ],
-  "updatedAt": 1798470018680
+  "updatedAt": 1798493421871
 }
