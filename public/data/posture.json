@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "posture-v5-eight-factor-aggregate",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "score": 52,
   "verdict": "谨慎",
   "factors": [
@@ -10,14 +10,14 @@
       "label": "趋势",
       "score": 53,
       "raw": -0.2,
-      "note": "5日 +0.7% · 20日 +0.5% · 距20日线 +1.8%",
+      "note": "5日 +1.1% · 20日 -0.3% · 距20日线 +1.9%",
       "inputs": {
-        "dev200": -0.0020338303035969396,
-        "ret5": 0.006548367692896573,
-        "ret20": 0.004570758063635827,
-        "dev20": 0.01817171059955358,
-        "longScore": 43.98308484820153,
-        "momentumScore": 59.00181910808936
+        "dev200": -0.0020233138512134596,
+        "ret5": 0.010861808700425302,
+        "ret20": -0.003294770313239881,
+        "dev20": 0.018820337679644528,
+        "longScore": 43.98834307439327,
+        "momentumScore": 59.34492040781663
       }
     },
     {
@@ -37,12 +37,12 @@
     {
       "key": "vol",
       "label": "波动",
-      "score": 74,
-      "raw": 15.51,
+      "score": 75,
+      "raw": 15.47,
       "note": "波动低位",
       "inputs": {
-        "vix": 15.51,
-        "change5Pct": -0.08764705882352941
+        "vix": 15.47,
+        "change5Pct": -0.10835734870317004
       }
     },
     {
@@ -65,18 +65,18 @@
     {
       "key": "liquidity",
       "label": "美元流动性",
-      "score": 34,
-      "raw": 66,
+      "score": 35,
+      "raw": 65,
       "note": "中性 · 改善 · 缓冲尚可",
       "inputs": {
         "source": "DollarLiquidity DLI",
-        "percentile5y": 66,
+        "percentile5y": 65,
         "status": "neutral",
         "momentum": "improving",
         "confidence": "high",
         "vulnerability": "high",
         "buffer": 11.2,
-        "dataAsOf": "2026-12-28",
+        "dataAsOf": "2026-12-29",
         "indicators": 12,
         "totalIndicators": 12
       }
@@ -119,20 +119,8 @@
     "crowding": 0.1,
     "valuation": 0.1
   },
-  "updatedAt": 1798579815282,
+  "updatedAt": 1798642825547,
   "history": [
-    {
-      "date": "2026-12-18",
-      "score": 53,
-      "trend": 60,
-      "credit": 53,
-      "vol": 77,
-      "leadership": 0,
-      "breadth": 48,
-      "liquidity": 32,
-      "crowding": 26,
-      "valuation": 67
-    },
     {
       "date": "2026-12-21",
       "score": 55,
@@ -202,6 +190,18 @@
       "leadership": 0,
       "breadth": 48,
       "liquidity": 34,
+      "crowding": 26,
+      "valuation": 67
+    },
+    {
+      "date": "2026-12-30",
+      "score": 52,
+      "trend": 53,
+      "credit": 60,
+      "vol": 75,
+      "leadership": 0,
+      "breadth": 48,
+      "liquidity": 35,
       "crowding": 26,
       "valuation": 67
     }
