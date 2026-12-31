@@ -8,41 +8,41 @@
     {
       "key": "trend",
       "label": "趋势",
-      "score": 41,
-      "raw": -1.7,
-      "note": "5日 -1.2% · 20日 -1.8% · 距20日线 +0.5%",
+      "score": 39,
+      "raw": -2,
+      "note": "5日 -1.5% · 20日 -2.1% · 距20日线 +0.2%",
       "inputs": {
-        "dev200": -0.017062681266101554,
-        "ret5": -0.011832144218724583,
-        "ret20": -0.017743550875673364,
-        "dev20": 0.005191121354234607,
-        "longScore": 36.468659366949225,
-        "momentumScore": 44.82906723255778
+        "dev200": -0.020216391848432047,
+        "ret5": -0.015018245193617052,
+        "ret20": -0.020910591993070438,
+        "dev20": 0.002112524848140618,
+        "longScore": 34.89180407578398,
+        "momentumScore": 42.212994552662785
       }
     },
     {
       "key": "credit",
       "label": "信用",
-      "score": 59,
-      "raw": 351,
-      "note": "利差偏高 · 近期收窄",
+      "score": 57,
+      "raw": 356,
+      "note": "利差偏高 · 近期稳定",
       "inputs": {
         "source": "ICE BofA US High Yield OAS",
-        "valueBps": 351,
-        "change20Bps": -9,
-        "dataAsOf": "2026-12-29",
-        "zScore": 1.5738
+        "valueBps": 356,
+        "change20Bps": 5,
+        "dataAsOf": "2026-12-30",
+        "zScore": 1.7344
       }
     },
     {
       "key": "vol",
       "label": "波动",
-      "score": 59,
-      "raw": 17.98,
+      "score": 61,
+      "raw": 17.54,
       "note": "波动回升",
       "inputs": {
-        "vix": 17.98,
-        "change5Pct": 0.1466836734693877
+        "vix": 17.54,
+        "change5Pct": 0.11862244897959173
       }
     },
     {
@@ -119,7 +119,7 @@
     "crowding": 0.1,
     "valuation": 0.1
   },
-  "updatedAt": 1798729215082,
+  "updatedAt": 1798752616776,
   "history": [
     {
       "date": "2026-12-22",
@@ -196,9 +196,9 @@
     {
       "date": "2026-12-31",
       "score": 48,
-      "trend": 41,
-      "credit": 59,
-      "vol": 59,
+      "trend": 39,
+      "credit": 57,
+      "vol": 61,
       "leadership": 0,
       "breadth": 48,
       "liquidity": 35,
