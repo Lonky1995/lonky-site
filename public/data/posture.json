@@ -38,11 +38,11 @@
       "key": "vol",
       "label": "波动",
       "score": 61,
-      "raw": 17.54,
+      "raw": 17.69,
       "note": "波动回升",
       "inputs": {
-        "vix": 17.54,
-        "change5Pct": 0.11862244897959173
+        "vix": 17.69,
+        "change5Pct": 0.12818877551020424
       }
     },
     {
@@ -65,18 +65,18 @@
     {
       "key": "liquidity",
       "label": "美元流动性",
-      "score": 35,
-      "raw": 65,
-      "note": "中性 · 改善 · 缓冲尚可",
+      "score": 34,
+      "raw": 66,
+      "note": "中性 · 稳定 · 缓冲尚可",
       "inputs": {
         "source": "DollarLiquidity DLI",
-        "percentile5y": 65,
+        "percentile5y": 66,
         "status": "neutral",
-        "momentum": "improving",
+        "momentum": "stable",
         "confidence": "high",
         "vulnerability": "high",
-        "buffer": 11.2,
-        "dataAsOf": "2026-12-30",
+        "buffer": 11.21,
+        "dataAsOf": "2026-12-31",
         "indicators": 12,
         "totalIndicators": 12
       }
@@ -84,12 +84,12 @@
     {
       "key": "crowding",
       "label": "拥挤度",
-      "score": 26,
-      "raw": 74,
-      "note": "偏拥挤（数据滞后）",
+      "score": 33,
+      "raw": 67,
+      "note": "中性（数据滞后）",
       "inputs": {
-        "crowding": 74,
-        "dataAsOf": "2026-12-14",
+        "crowding": 67,
+        "dataAsOf": "2026-12-28",
         "stale": "true"
       }
     },
@@ -119,7 +119,7 @@
     "crowding": 0.1,
     "valuation": 0.1
   },
-  "updatedAt": 1798752616776,
+  "updatedAt": 1798839016080,
   "history": [
     {
       "date": "2026-12-22",
@@ -201,8 +201,8 @@
       "vol": 61,
       "leadership": 0,
       "breadth": 48,
-      "liquidity": 35,
-      "crowding": 26,
+      "liquidity": 34,
+      "crowding": 33,
       "valuation": 67
     }
   ]
